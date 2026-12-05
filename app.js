@@ -4,7 +4,7 @@
 const D = window.HUB || HUB;
 const nav = [
 ["overview","◈","Overview"],["q1","01","Q1 · Lanzamiento"],["q2","02","Q2 · Crecimiento"],["q3","03","Q3 · Expansión"],["q4","04","Q4 · Consolidación"],
-["campaigns","◉","Campañas"],["calendar","▦","Calendario maestro"],["content","▤","Content Studio"],["social","◎","Social Media"],["paid","◌","Paid Media"],["crm","♧","CRM & Community"],["events","◇","Eventos"],["budget","▥","Presupuesto"],["analytics","▧","Analytics"],["brand","✳","Brand Center"]
+["campaigns","◉","Campañas"],["calendar","▦","Calendario maestro"],["content","▤","Content Studio"],["social","◎","Social Media"],["paid","◌","Paid Media"],["crm","♧","CRM & Community"],["events","◇","Eventos"],["budget","▥","Presupuesto"],["analytics","▧","Analytics"],["website","↗","Website Experience"],["brand","✳","Brand Center"]
 ];
 const euro=n=>new Intl.NumberFormat("es-ES",{style:"currency",currency:"EUR",maximumFractionDigits:0}).format(n);
 const fmt=n=>new Intl.NumberFormat("es-ES").format(n);
@@ -114,7 +114,7 @@ function modal(c){document.getElementById("dialog")?.remove();const el=document.
 document.body.appendChild(el);el.querySelector("#closeDialog").focus();el.addEventListener("click",e=>{if(e.target===el||e.target.id==="closeDialog")el.remove()});}
 function render(){const navEl=document.getElementById("navigation");navEl.innerHTML=nav.map(([key,icon,label])=>'<button class="'+(route===key?"active":"")+'" data-route="'+key+'"><span class="nav-ico">'+icon+'</span>'+esc(label)+'</button>').join("");document.getElementById("breadcrumbs").textContent="CASA TARI / "+(nav.find(x=>x[0]===route)?.[2]||"OVERVIEW").toUpperCase();
 const pages={overview,campaigns,calendar,content,social,paid,crm,events,budget,analytics,brand};document.getElementById("main").innerHTML=route[0]==="q"&&/^q[1-4]$/.test(route)?quarter(Number(route[1])):(pages[route]||overview)();}
-document.addEventListener("click",e=>{const r=e.target.closest("[data-route]");if(r){route=r.dataset.route;tab=r.dataset.gotab||"general";document.getElementById("sidebar").classList.remove("open");render();window.scrollTo(0,0);return}const t=e.target.closest("[data-tab]");if(t){tab=t.dataset.tab;render();window.scrollTo(0,0);return}const c=e.target.closest("[data-campaign]");if(c){const found=D.campaigns.find(x=>x.id===c.dataset.campaign);if(found)modal(found)}});
+document.addEventListener("click",e=>{const r=e.target.closest("[data-route]");if(r){if(r.dataset.route==="website"){window.location.href="website-experience.html";return}route=r.dataset.route;tab=r.dataset.gotab||"general";document.getElementById("sidebar").classList.remove("open");render();window.scrollTo(0,0);return}const t=e.target.closest("[data-tab]");if(t){tab=t.dataset.tab;render();window.scrollTo(0,0);return}const c=e.target.closest("[data-campaign]");if(c){const found=D.campaigns.find(x=>x.id===c.dataset.campaign);if(found)modal(found)}});
 document.addEventListener("change",e=>{if(e.target.id==="category-filter"){campaignFilter=e.target.value;render()}if(e.target.id==="channel-filter"){channelFilter=e.target.value;render()}});
 document.addEventListener("input",e=>{if(e.target.id==="campaign-search"){search=e.target.value;const cursor=e.target.selectionStart;render();const i=document.getElementById("campaign-search");if(i){i.focus();i.setSelectionRange(cursor,cursor)}}});
 document.addEventListener("keydown",e=>{if(e.key==="Escape")document.getElementById("dialog")?.remove()});
