@@ -11,7 +11,7 @@ months:[
 {n:"Agosto",q:3,budget:1500,paid:500,sessions:15000,ig:6800,tiktok:3200,subs:5600,society:2100,founding:500,wait:600,units:240,phase:"Retención",drop:"Caribe + Perú · prelanzamiento",headline:"Nuevas piezas, nuevos descubrimientos.",activities:["Cerrar narrativamente el especial Caribe","Abrir lista de espera de Perú","Activar The Archive según inventario, sin descuento","Organizar segmentación y flujos de recompra","Evaluar contenidos y aprendizajes de verano"],contents:["Cierre editorial Caribe","Teaser Perú","Podcast semanal"]},
 {n:"Septiembre",q:3,budget:3300,paid:1200,sessions:20000,ig:7500,tiktok:3600,subs:6200,society:2300,founding:500,wait:400,units:360,phase:"Reactivación",drop:"Drop 005 · Perú",headline:"El descubrimiento continúa: Perú.",activities:["Lanzar edición Perú","Prelanzar Venezuela y crear waitlist","Aplicar CRM de recompra y segmentación RFM","Revisar embudo y CRO de fichas de producto","Relanzar narrativa de otoño editorial"],contents:["Drop Film Perú","Cuatro minidocumentales Perú","Podcast semanal","Lookbook"]},
 {n:"Octubre",q:4,budget:2800,paid:1000,sessions:18000,ig:8200,tiktok:4000,subs:6700,society:2500,founding:500,wait:700,units:480,phase:"Consolidación",drop:"Drop 006 · Venezuela",headline:"Nuevas historias desde Venezuela.",activities:["Lanzar edición Venezuela","Prelanzar Honduras","Optimizar campañas de adquisición y retención","Dar visibilidad a Collectors y testimonios","Preparar calendario editorial de regalos"],contents:["Drop Film Venezuela","Cuatro minidocumentales Venezuela","Podcast semanal"]},
-{n:"Noviembre",q:4,budget:3200,paid:1200,sessions:22000,ig:9000,tiktok:4500,subs:7300,society:2700,founding:500,wait:1100,units:480,phase:"Fidelización",drop:"Drop 007 · Honduras",headline:"Las historias que elegimos regalar.",activities:["Lanzar edición Honduras","Prelanzar Navidad y Open House 002","Plantear alternativa premium a Black Friday sin descuentos","Segmentar regalos, fechas y compradores previos","Crear guías de regalo y campañas de remarketing"],contents:["Drop Film Honduras","Cuatro minidocumentales Honduras","Guías de regalo","Podcast semanal"]},
+{n:"Noviembre",q:4,budget:3200,paid:1200,sessions:22000,ig:9000,tiktok:4500,subs:7300,society:2700,founding:500,wait:1100,units:480,phase:"Fidelización",drop:"Drop 007 · Honduras",headline:"Las historias que elegimos regalar.",activities:["Lanzar edición Honduras","Prelanzar Navidad y Open House 002","Evaluar Black Friday exclusivamente en The Archive si queda más del 30% del inventario de las colecciones","Segmentar regalos, fechas y compradores previos","Crear guías de regalo y campañas de remarketing"],contents:["Drop Film Honduras","Cuatro minidocumentales Honduras","Guías de regalo","Podcast semanal"]},
 {n:"Diciembre",q:4,budget:5000,paid:2000,sessions:35000,ig:10000,tiktok:5000,subs:8000,society:3000,founding:500,wait:700,units:480,phase:"Cierre",drop:"Edición Navidad + Open House 002",headline:"Regalar un descubrimiento.",activities:["Lanzar selección de Navidad","Realizar Open House 002 (fecha por validar)","Cuidar plazos, entregas, poscompra y reseñas","Evaluar rentabilidad, ventas por cohorte y CRM","Preparar previsión de continuidad para 2028"],contents:["Edición Navidad","Cobertura Open House 002","Podcast semanal","Resumen anual"]}
 ],
 quarters:[
@@ -22,14 +22,14 @@ quarters:[
 ],
 campaigns:[
 {id:"C01",name:"Presentación de Casa Tari",q:1,start:1,end:1,category:"Branding",description:"Manifiesto, Brand Film, dossier editorial y lanzamiento de la landing.",channels:["Web","Social","PR","SEO"]},
-{id:"C02",name:"Casa Tari Society",q:1,start:1,end:3,category:"Comunidad",description:"Captación gratuita, acceso anticipado y experiencias; WhatsApp y Klaviyo.",channels:["CRM","WhatsApp","Social"]},
+{id:"C02",name:"Casa Tari Society",q:1,start:1,end:12,category:"Comunidad",description:"Captación gratuita, acceso anticipado y experiencias; WhatsApp y Klaviyo.",channels:["CRM","WhatsApp","Social"]},
 {id:"C03",name:"Founding Members",q:1,start:1,end:2,category:"Comunidad",description:"Primeros 500 registros válidos, acreditación digital numerada y acceso +24 h.",channels:["CRM","Social","Web"]},
 {id:"C04",name:"Prelanzamiento México",q:1,start:2,end:2,category:"Drop",description:"Presentación de cuatro marcas, lookbook, storytelling y waitlist.",channels:["Web","Social","CRM","PR"]},
 {id:"C05",name:"San Valentín editorial",q:1,start:2,end:2,category:"Estacional",description:"Piezas con historia, regalo singular, enfoque editorial sin descuentos.",channels:["Social","Journal","Email"]},
 {id:"C06",name:"8M · Voces creativas",q:1,start:3,end:3,category:"Editorial",description:"Contenido condicionado a historias auténticas de creadoras y colaboradoras.",channels:["Social","Journal","PR"]},
 {id:"C07",name:"Lanzamiento México",q:1,start:3,end:3,category:"Drop",description:"Acceso anticipado, ecommerce, venta tres primeras semanas, poscompra y reseñas.",channels:["Paid","Web","CRM","Social"]},
 {id:"C08",name:"Primavera · Editorial",q:1,start:3,end:3,category:"Estacional",description:"Materialidad, estilismos y expresión personal, sin promoción basada en descuentos.",channels:["Social","Email","Journal"]},
-{id:"C09",name:"Collectors · Inicio",q:1,start:3,end:3,category:"Fidelización",description:"Archivo digital de sellos y recompensas; acceso con primera compra.",channels:["CRM","Web","CX"]},
+{id:"C09",name:"Collectors · Fidelización continua",q:1,start:3,end:12,category:"Fidelización",description:"Archivo digital de sellos y recompensas; acceso con primera compra.",channels:["CRM","Web","CX"]},
 {id:"C10",name:"Prelanzamiento Colombia",q:1,start:3,end:3,category:"Drop",description:"Teaser y apertura de lista de espera durante última semana de marzo.",channels:["Social","CRM","Web"]},
 {id:"C11",name:"Lanzamiento Colombia",q:2,start:4,end:4,category:"Drop",description:"Segundo drop, cuatro marcas, cine documental y campañas de venta.",channels:["Web","Paid","CRM","Social"]},
 {id:"C12",name:"Prelanzamiento Argentina",q:2,start:4,end:4,category:"Drop",description:"Activación de lista de espera y narración de origen.",channels:["Web","Social","CRM"]},
@@ -37,8 +37,8 @@ campaigns:[
 {id:"C14",name:"Lanzamiento Argentina",q:2,start:5,end:5,category:"Drop",description:"Tercer drop y narración de cuatro perspectivas de diseño.",channels:["Paid","Web","Social","CRM"]},
 {id:"C15",name:"Open House 001",q:2,start:5,end:5,category:"Evento",description:"Tres días, finales de mayo, experiencia física de descubrimiento.",channels:["Evento","PR","CRM","Social"]},
 {id:"C16",name:"Prelanzamiento Caribe",q:2,start:5,end:5,category:"Drop",description:"Edición especial de verano: captación y expectativa.",channels:["Web","Social","CRM"]},
-{id:"C17",name:"Especial Caribe",q:2,start:6,end:8,category:"Drop",description:"12 marcas y 1.800 unidades de inventario, con calendario comercial y contenido escalonado.",channels:["Web","Paid","CRM","Social"]},
-{id:"C18",name:"Verano editorial",q:3,start:7,end:8,category:"Estacional",description:"Narrativa Caribe, procesos y expresión sin descuento.",channels:["Journal","Social","Email"]},
+{id:"C17",name:"Lanzamiento Caribe · Drop 004",q:2,start:6,end:6,category:"Drop",description:"Lanzamiento simultáneo de las 12 marcas en junio; 1.800 unidades de inventario. Contenido editorial escalonado hasta agosto.",channels:["Web","Paid","CRM","Social"]},
+{id:"C18",name:"Verano editorial",q:2,start:6,end:8,category:"Estacional",description:"Narrativa Caribe, procesos y expresión sin descuento.",channels:["Journal","Social","Email"]},
 {id:"C19",name:"Prelanzamiento Perú",q:3,start:8,end:8,category:"Drop",description:"Teaser de temporada, cuatro marcas y lista de espera.",channels:["CRM","Social","Web"]},
 {id:"C20",name:"Lanzamiento Perú",q:3,start:9,end:9,category:"Drop",description:"Drop Perú, campaña comercial y storytelling.",channels:["Web","Paid","CRM","PR"]},
 {id:"C21",name:"Prelanzamiento Venezuela",q:3,start:9,end:9,category:"Drop",description:"Nueva edición y lista de espera.",channels:["Social","CRM","Web"]},
@@ -46,8 +46,25 @@ campaigns:[
 {id:"C23",name:"Prelanzamiento Honduras",q:4,start:10,end:10,category:"Drop",description:"Presentación de cuatro marcas y captación.",channels:["Social","CRM","Web"]},
 {id:"C24",name:"Lanzamiento Honduras",q:4,start:11,end:11,category:"Drop",description:"Drop Honduras y preparación de periodo de regalos.",channels:["Web","Paid","CRM","PR"]},
 {id:"C25",name:"Regalos sin descuentos",q:4,start:11,end:12,category:"Estacional",description:"Guías de regalos y alternativa premium a Black Friday.",channels:["Social","Email","Journal","Paid"]},
-{id:"C26",name:"Navidad · selección",q:4,start:11,end:12,category:"Estacional",description:"Edición y contenidos de Navidad, logística y postcompra.",channels:["Web","Paid","CRM","Social"]},
-{id:"C27",name:"Open House 002",q:4,start:12,end:12,category:"Evento",description:"Evento previsto en diciembre; sede, fechas y presupuesto por validar.",channels:["Evento","PR","Social","CRM"]}
+{id:"C26",name:"Prelanzamiento Navidad",q:4,start:11,end:11,category:"Drop",description:"Teaser, presentación de la selección y captación antes del lanzamiento de diciembre.",channels:["Web","Paid","CRM","Social"]},
+{id:"C27",name:"Open House 002",q:4,start:12,end:12,category:"Evento",description:"Evento previsto en diciembre; sede, fechas y presupuesto por validar.",channels:["Evento","PR","Social","CRM"]},
+{"id":"C28","name":"Mantenimiento México","q":2,"start":4,"end":4,"category":"Drop","description":"Continuidad comercial, remarketing y contenido; periodo orientativo, seguimiento de cohorte a 90 días.","channels":["Paid","CRM","Social","Web"]},
+{"id":"C29","name":"Mantenimiento Colombia","q":2,"start":5,"end":5,"category":"Drop","description":"Continuidad comercial, remarketing y contenido; periodo orientativo, seguimiento de cohorte a 90 días.","channels":["Paid","CRM","Social","Web"]},
+{"id":"C30","name":"Mantenimiento Argentina","q":2,"start":6,"end":6,"category":"Drop","description":"Continuidad comercial, remarketing y contenido; periodo orientativo, seguimiento de cohorte a 90 días.","channels":["Paid","CRM","Social","Web"]},
+{"id":"C31","name":"Mantenimiento Perú","q":4,"start":10,"end":10,"category":"Drop","description":"Continuidad comercial, remarketing y contenido; periodo orientativo, seguimiento de cohorte a 90 días.","channels":["Paid","CRM","Social","Web"]},
+{"id":"C32","name":"Mantenimiento Venezuela","q":4,"start":11,"end":11,"category":"Drop","description":"Continuidad comercial, remarketing y contenido; periodo orientativo, seguimiento de cohorte a 90 días.","channels":["Paid","CRM","Social","Web"]},
+{"id":"C33","name":"Mantenimiento Honduras","q":4,"start":12,"end":12,"category":"Drop","description":"Continuidad comercial, remarketing y contenido; periodo orientativo, seguimiento de cohorte a 90 días.","channels":["Paid","CRM","Social","Web"]},
+{"id":"C34","name":"Mantenimiento Caribe","q":3,"start":7,"end":8,"category":"Drop","description":"Las 12 marcas permanecen activas; continuidad comercial y editorial.","channels":["Paid","CRM","Social","Web"]},
+{"id":"C35","name":"Lanzamiento Navidad · Drop 008","q":4,"start":12,"end":12,"category":"Drop","description":"Lanzamiento comercial de la edición especial de Navidad.","channels":["Web","Paid","CRM","Social"]},
+{"id":"C36","name":"Anuncio Open House 002","q":4,"start":11,"end":12,"category":"Evento","description":"Presentación, captación y RSVP antes del evento de diciembre.","channels":["PR","Social","CRM","Web"]},
+{"id":"C37","name":"Black Friday · condicionado","q":4,"start":11,"end":11,"category":"Estacional","description":"Solo activar en The Archive si queda más del 30% de los artículos de las colecciones; nunca en el drop activo.","channels":["Web","CRM","Paid"]},
+{"id":"C38","name":"The Archive","q":2,"start":4,"end":12,"category":"Drop","description":"Remanentes de colecciones anteriores; sin descuentos habituales.","channels":["Web","CRM"]},
+{"id":"C39","name":"Día del Padre","q":1,"start":3,"end":3,"category":"Estacional","description":"Propuesta editorial estacional; fechas y creatividad pendientes de validación.","channels":["Social","Journal","Email"]},
+{"id":"C40","name":"Día del Libro y diseño","q":2,"start":4,"end":4,"category":"Estacional","description":"Propuesta editorial estacional; fechas y creatividad pendientes de validación.","channels":["Social","Journal","Email"]},
+{"id":"C41","name":"Día de la Madre","q":2,"start":4,"end":5,"category":"Estacional","description":"Propuesta editorial estacional; fechas y creatividad pendientes de validación.","channels":["Social","Journal","Email"]},
+{"id":"C42","name":"Back to Routine","q":3,"start":8,"end":9,"category":"Estacional","description":"Propuesta editorial estacional; fechas y creatividad pendientes de validación.","channels":["Social","Journal","Email"]},
+{"id":"C43","name":"Autumn Edit","q":3,"start":9,"end":10,"category":"Estacional","description":"Propuesta editorial estacional; fechas y creatividad pendientes de validación.","channels":["Social","Journal","Email"]},
+{"id":"C44","name":"Christmas Edit","q":4,"start":11,"end":12,"category":"Estacional","description":"Propuesta editorial estacional; fechas y creatividad pendientes de validación.","channels":["Social","Journal","Email"]}
 ],
 channels:[
 {name:"Web & ecommerce",purpose:"Home híbrida editorial y comercial; Shop, Discover y Community.",actions:["WooCommerce, fichas, wishlist y checkout invitado","Current Drop, The Archive y regalos","Landing y listas de espera por drop","Optimización de experiencia y CRO"]},
@@ -91,6 +108,6 @@ notes:[
 "Los 225.000 accesos comerciales y una conversión del 1,5% con 1,3 unidades por pedido implican unas 4.388 unidades online, de modo que el resto del objetivo exigiría ventas adicionales o modificación del supuesto. La atribución a eventos es hipótesis.",
 "Los 7.500 € de Paid Media enero-mayo están contenidos en los 22.000 € de marketing del mismo período.",
 "Las fechas específicas de campaña, conceptos creativos de cada país, costes de eventos y recursos deben validarse; los meses son el escenario de trabajo.",
-"Sin descuentos comerciales generales. Recompensas Collectors requieren condiciones y validación de margen."
+"Sin descuentos comerciales generales; Black Friday solo en The Archive si el inventario restante supera el 30%. Recompensas Collectors requieren condiciones y validación de margen."
 ]
 };
