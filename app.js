@@ -45,7 +45,7 @@ if(tab==="creative")content=hero("Q"+q+" · DIRECCIÓN CREATIVA",d.focus,d.conce
 if(tab==="kpis")content=kpis([["Sesiones",fmt(d.sessions),"Q"+q],["Unidades",fmt(d.units),"Ventas calendario"],["UGC",fmt(d.ugc),"Espontáneo"],["PR",fmt(d.pr),"Menciones nuevas"]])+panel("Matriz mensual de objetivos",monthlyKpis(ms))+panel("Riesgos de atribución",note("La conversión ecommerce de 1,5%, AOV de 200 € y CAC ≤12 € solo aplican cuando hay venta. Las unidades a 90 días se evalúan por drop y no equivalen a unidades del trimestre.")+ul(["Seguidores, Society y suscriptores: acumulados a final de mes.","Sesiones, registros de waitlist y unidades: flujo mensual.","Los registros en varias listas de espera pueden corresponder a una misma persona.","No presentar las metas como resultados conseguidos."]));
 if(tab==="money")content=kpis([["Marketing Q"+q,euro(d.budget),"Presupuesto previsto"],["Paid Media",euro(d.paid),"Incluido en marketing"],["% anual",(100*d.budget/45000).toFixed(1).replace(".",",")+" %","De 45.000 €"],["Meses",ms.map(m=>euro(m.budget)).join(" / "),"Secuencia trimestral"]])+budgetPanel(q);
 return pagehead("PLAN TRIMESTRAL / 2027","Q"+q+" · "+d.title,d.focus,"Q"+q+" / "+euro(d.budget))+
-'<div class="tabs">'+tabs.map(x=>'<button class="tab '+(tab===x[0]?"active":"")+'" data-tab="'+x[0]+'">'+x[1]+'</button>').join("")+'</div>'+note('Referencia: documento estratégico, capítulo 6. Las distribuciones numéricas mensuales y trimestrales son previsiones de trabajo pendientes de validación.')+content;
+'<div class="tabs">'+tabs.map(x=>'<button class="tab '+(tab===x[0]?"active":"")+'" data-tab="'+x[0]+'">'+x[1]+'</button>').join("")+'</div>'+content;
 }
 function dateLabel(c){const f=d=>d?d.slice(8,10)+"/"+d.slice(5,7):"";return f(c.startDate)+" – "+(c.endCondition|| (c.endDate?f(c.endDate):"Sin finalización"))}
 const holidays={"01-01":"Año Nuevo","01-06":"Reyes","03-19":"San José (por verificar)","03-25":"Jueves Santo","03-26":"Viernes Santo","05-01":"Trabajo","05-15":"San Isidro","08-16":"Asunción trasladada (por verificar)","10-12":"Fiesta Nacional","11-01":"Todos los Santos","11-09":"Almudena","12-06":"Constitución","12-08":"Inmaculada","12-25":"Navidad"};
@@ -104,7 +104,7 @@ panel("Desglose por trimestre",D.quarters.map(q=>'<button class="tab" data-route
 }
 function analytics(){return pagehead("ANALYTICS","Scorecard de objetivos","Métricas de planificación y condiciones de medición: no hay datos reales conectados.")+
 kpis([["Sesiones anuales","300.000","Objetivo"],["Unidades calendario","4.680","Proyección 2027"],["Unidades 90 días","4.800","Meta por cohortes"],["Society","3.000","Cierre acumulado"]])+
-panel("Objetivos SMART anuales · capítulo 6",table(["Métrica","Objetivo","Definición / limitación"],D.metrics.map(m=>[m.label,m.target,m.note])))+
+panel("Objetivos SMART anuales",table(["Métrica","Objetivo","Definición / limitación"],D.metrics.map(m=>[m.label,m.target,m.note])))+
 panel("Seguimiento mensual",monthlyKpis(D.months.slice(0,3))+note("Q1 mostrado como ejemplo de seguimiento; cambia a cada trimestre para consultar su propia matriz."))+
 panel("Coherencia y atribución",ul(D.notes));
 }
