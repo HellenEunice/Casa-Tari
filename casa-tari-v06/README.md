@@ -1,0 +1,2 @@
+# Casa Tari V06 — The Grand Opening
+Prototipo académico, noindex deliberado. 23 fichas, 600 unidades, compra local simulada. Subir los archivos WebP a casa-tari-v06/assets/ conservando los nombres. Los datos técnicos, condiciones y biografías deben verificarse antes de producción. No hay pagos ni CRM real. SEO/GEO/AEO: HTML semántico, metadata, canonical, enlaces y datos estructurados ilustrativos; indexación y medición real pendientes.
