@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="logo.webp.png" alt="Casa Tari — La Casa de los Descubrimientos" width="260">
+  <img src="assets/brand/logo.webp.png" alt="Casa Tari — La Casa de los Descubrimientos" width="260">
 </p>
 
 <h1 align="center">CASA TARI · Marketing Hub 2027</h1>
@@ -93,21 +93,26 @@ Son metas y escenarios de planificación, no resultados observados. Las cifras d
 
 ## 06 · Estructura del repositorio
 
-| Archivo o carpeta | Función |
+El código y los recursos están organizados por función. Las páginas HTML de acceso público permanecen en la raíz para mantener sus URLs de GitHub Pages.
+
+| Carpeta | Contenido |
 | --- | --- |
-| `index.html`, `app.js`, `styles.css` | Marketing Hub, navegación y diseño. |
-| `data.js` | Plan maestro, campañas, presupuesto y objetivos. |
-| `campaign-detail-*` | Fichas detalladas de campañas Q1. |
-| `website-experience.html`, `v01.html`–`v06.html` | Simulador y etapas de la experiencia web. |
-| `casa-tari-v06/` | Ecommerce conceptual, catálogo, Journal y comunidad. |
-| `*-studio.html`, `*-studio.js`, `*-studio-data.js`, `*-studio.css` | Departamentos especializados y simuladores. |
-| `pr*.html`, `pr.js`, `pr.css` | Centro de prensa y materiales editoriales. |
-| `assets/`, `casa-tari-v06/assets/` | Recursos visuales. |
+| [`assets/`](assets/) | Banco visual, logotipo, recursos editoriales y fotografías agrupadas. |
+| [`core/`](core/) | Código, estilos y datos maestros del Marketing Hub. |
+| [`campaigns/`](campaigns/) | Datos, estilos y lógica de las fichas de campaña. |
+| [`studios/`](studios/) | Código y datos de cada departamento de marketing, separados por carpeta. |
+| [`website/`](website/) | Recursos interactivos del House Tour y Discover the Makers. |
+| [`casa-tari-v06/`](casa-tari-v06/) | Ecommerce conceptual, fichas, Journal, comunidad y recursos comerciales. |
+| [`docs/`](docs/) | Documentación técnica y mapa de reorganización. |
+
+**Entradas públicas:** `index.html`, `website-experience.html`, `v01.html`–`v06.html` y las páginas HTML de los Studios y PR. Los enlaces públicos se conservan; no se ha cambiado el diseño del sitio.
 
 <details>
 <summary>Información técnica y publicación</summary>
 
-El proyecto utiliza HTML, CSS y JavaScript sin frameworks ni instalación de dependencias. Se sirve mediante GitHub Pages desde la rama `main`, carpeta raíz. Para una revisión local, abrir el proyecto mediante un servidor HTTP estático. Mantener las rutas relativas de los archivos y recursos.
+El proyecto utiliza HTML, CSS y JavaScript sin frameworks ni instalación de dependencias. Se sirve mediante GitHub Pages desde la rama `main`, carpeta raíz. Para una revisión local, utilizar un servidor HTTP estático. No mover las páginas públicas sin actualizar sus dependencias.
+
+Las fotografías originalmente subidas a la raíz se conservan en `assets/uploads/`, con el logotipo en `assets/brand/`. Las imágenes activas del catálogo V06 permanecen intactas en `casa-tari-v06/assets/`.
 
 Los registros de demostración se conservan en el navegador cuando corresponde. No hay backend comercial ni cuentas publicitarias conectadas.
 
